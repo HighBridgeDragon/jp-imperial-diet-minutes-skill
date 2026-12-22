@@ -16,7 +16,7 @@ npx skills add HighBridgeDragon/jp-imperial-diet-minutes-skill
 
 Claude Desktop, claude.ai, OpenAI Codex, Goose, Gemini CLI 等への共通導入手順は、以下の共通ガイドをご確認ください。
 
-👉 [**クライアント別共通インストールガイド (jp-skills-shared)**](https://github.com/HighBridgeDragon/jp-skills-shared/blob/main/docs/install-guide.md)
+👉 [**クライアント別共通インストールガイド (skills-shared)**](https://github.com/HighBridgeDragon/skills-shared/blob/main/docs/install-guide.md)
 
 - Releases 添付の `jp-imperial-diet-minutes.zip` を用いた導入手順
 - 各クライアントでの配置先および動作要件
@@ -53,4 +53,4 @@ HTTPS GET で生の JSON を取得できる手段が 1 つあれば動作しま�
 ## 出典
 
 - [帝国議会会議録検索システム](https://teikokugikai-i.ndl.go.jp/)
-- クライアント仕様・規格の出典一覧は [共通インストールガイドの出典節](https://github.com/HighBridgeDragon/jp-skills-shared/blob/main/docs/install-guide.md#出典) を参照
+- クライアント仕様・規格の出典一覧は [共通インストールガイドの出典節](https://github.com/HighBridgeDragon/skills-shared/blob/main/docs/install-guide.md#出典) を参照
